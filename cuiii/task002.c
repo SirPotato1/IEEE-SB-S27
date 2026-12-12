@@ -196,7 +196,7 @@ printf("Sum is %d", sum);
 }
 */
 
-
+/*
 #include <stdio.h>
 
 int main() {
@@ -243,3 +243,4 @@ int main() {
     }
     printf("\n");
 }
+*/
